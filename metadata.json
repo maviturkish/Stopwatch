@@ -1,0 +1,6 @@
+{
+  "name": "Stopwatch",
+  "description": "A clean and modern stopwatch app with a large timer display and controls for start, pause, resume, and reset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
